@@ -10,7 +10,7 @@ Welcome to the HopeConnect Wiki! Here you’ll find clear documentation to help 
 HopeConnect is a RESTful API backend that links verified orphanages, sponsors, volunteers, and donors with orphans in Gaza to empower and support them. In order to effectively manage and track humanitarian aid in real time, this platform seeks to establish a transparent and reliable environment.
 
 ***
-## **Project gool**
+## **Project goal**
 The HopeConnect project seeks to create a safe and dependable backend API system to assist Gaza's orphaned children following war. By matching volunteers with confirmed orphanages, the system helps with donations, sponsorships, and volunteer work. With an eye towards real humanitarian impact via technology, it guarantees openness, responsibility, and efficiency in delivering aid.
 
 ***
