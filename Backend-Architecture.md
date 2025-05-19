@@ -13,3 +13,11 @@ We also use other architectural concepts like:
 - **Layered architecture:** separating service, repository, and controller layers.  
 - **JWT-based authentication** for secure user sessions.  
 - **RESTful API principles** for standardized endpoint design.
+
+***
+## **The project follows the following package structure**
+
+<img width="531" alt="Screenshot 2025-05-19 at 17 18 14" src="https://github.com/user-attachments/assets/8994c8b0-2f5b-46b4-ae62-d6c258e6e872" />
+
+
+
