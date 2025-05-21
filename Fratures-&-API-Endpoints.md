@@ -182,6 +182,12 @@
 ## **Reports**
 
 * 🟢 `GET` `/api/reports/orphans/health-summary` – Orphan health summary  
-* 🟢 `GET` `/api/reports/donations` – Donation reports  
+* 🟢 `GET` `/api/reports/donations` – Donation reports 
 
+ 
+***
+Access our Swagger-generated API documentation here:
 
+[Swagger Docs](https://682e40392ee7d0f07dfebe11--visionary-cendol-fa6b86.netlify.app)
+
+This interactive Swagger UI provides detailed information about all available endpoints, request parameters, and response formats.
